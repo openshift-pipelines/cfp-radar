@@ -55,28 +55,6 @@ TRANSP:OPAQUE
 URL:https://aws.amazon.com/summits/paris/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[CFP Deadline] IT-Tage
-DTSTART;VALUE=DATE:20260430
-DTEND;VALUE=DATE:20260501
-UID:f58d484e1a4d-cfp@cfp-radar
-DESCRIPTION:Website: https://www.it-tage.org\nCFP: https://www.ittage.info
- rmatik-aktuell.de/index.html\nTopics: devops
-LOCATION:Frankfurt am Main\, Germany
-TRANSP:TRANSPARENT
-URL:https://www.ittage.informatik-aktuell.de/index.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:IT-Tage
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261211
-UID:f58d484e1a4d-event@cfp-radar
-DESCRIPTION:Website: https://www.it-tage.org\nCFP: https://www.ittage.info
- rmatik-aktuell.de/index.html\nTopics: devops
-LOCATION:Frankfurt am Main\, Germany
-TRANSP:OPAQUE
-URL:https://www.it-tage.org
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:SciPy India
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261221
