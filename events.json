@@ -1036,7 +1036,7 @@
     "cfp_url": "https://www.ittage.informatik-aktuell.de/index.html",
     "description": "",
     "relevance_score": 0.5499999999999999,
-    "last_updated": "2026-12-08T17:39:27.098943",
+    "last_updated": "2026-12-09T19:57:10.433258",
     "id": "f58d484e1a4d"
   },
   {
@@ -1730,7 +1730,7 @@
     "cfp_url": "https://builditsummit.com/call-for-speakers",
     "description": "",
     "relevance_score": 0.5499999999999999,
-    "last_updated": "2026-12-08T17:39:27.098940",
+    "last_updated": "2026-12-09T19:57:10.433253",
     "id": "b1ed3d055793"
   },
   {
@@ -1746,7 +1746,7 @@
     "cfp_url": null,
     "description": "",
     "relevance_score": 0.3,
-    "last_updated": "2026-12-08T17:39:27.296041",
+    "last_updated": "2026-12-09T19:57:10.587268",
     "id": "74f39140e7c7"
   },
   {
@@ -1762,7 +1762,7 @@
     "cfp_url": null,
     "description": "",
     "relevance_score": 0.4,
-    "last_updated": "2026-12-08T17:39:27.444714",
+    "last_updated": "2026-12-09T19:57:10.696142",
     "id": "9271fd3568bc"
   },
   {
@@ -1778,7 +1778,7 @@
     "cfp_url": "https://upstream.snowxa.com/submissions",
     "description": "",
     "relevance_score": 0.4,
-    "last_updated": "2026-12-08T17:39:27.326729",
+    "last_updated": "2026-12-09T19:57:10.795666",
     "id": "0f9f94494966"
   },
   {
@@ -1794,7 +1794,7 @@
     "cfp_url": "https://cfp.fun-ocaml.com/fun-ocaml-2027-bengaluru/cfp",
     "description": "",
     "relevance_score": 0.5,
-    "last_updated": "2026-12-08T17:39:27.326744",
+    "last_updated": "2026-12-09T19:57:10.795697",
     "id": "21e4cbe55832"
   },
   {
@@ -1810,8 +1810,26 @@
     "cfp_url": null,
     "description": "",
     "relevance_score": 0.3,
-    "last_updated": "2026-12-08T17:39:27.238851",
+    "last_updated": "2026-12-09T19:57:10.683620",
     "id": "ff3d77a97583"
+  },
+  {
+    "name": "JavaLand",
+    "city": "Rust",
+    "country": "Germany",
+    "start_date": "2027-03-01",
+    "website": "https://www.javaland.eu",
+    "event_type": "conference",
+    "end_date": "2027-03-03",
+    "topics": [
+      "devops"
+    ],
+    "cfp_deadline": null,
+    "cfp_url": null,
+    "description": "",
+    "relevance_score": 0.44999999999999996,
+    "last_updated": "2026-12-09T19:57:10.452065",
+    "id": "c2dba2d1ceb5"
   },
   {
     "name": "BASTA! Spring",
@@ -1828,7 +1846,7 @@
     "cfp_url": null,
     "description": "",
     "relevance_score": 0.5499999999999999,
-    "last_updated": "2026-12-08T17:39:27.098013",
+    "last_updated": "2026-12-09T19:57:10.452091",
     "id": "d1ca8bc41599"
   },
   {
@@ -1844,7 +1862,7 @@
     "cfp_url": "https://event.drupalmountaincamp.ch/mountain-camp-2027",
     "description": "",
     "relevance_score": 0.5,
-    "last_updated": "2026-12-08T17:39:27.326750",
+    "last_updated": "2026-12-09T19:57:10.795703",
     "id": "9d01e2ce8447"
   },
   {
@@ -1860,7 +1878,7 @@
     "cfp_url": "https://www.testautomationdays.com/call-for-cases",
     "description": "",
     "relevance_score": 0.4,
-    "last_updated": "2026-12-08T17:39:27.517499",
+    "last_updated": "2026-12-09T19:57:11.158706",
     "id": "078aa2a6764d"
   },
   {
@@ -1876,7 +1894,7 @@
     "cfp_url": null,
     "description": "",
     "relevance_score": 0.3,
-    "last_updated": "2026-12-08T17:39:27.477628",
+    "last_updated": "2026-12-09T19:57:11.047421",
     "id": "16b7947860f1"
   },
   {
@@ -1892,7 +1910,7 @@
     "cfp_url": "https://sessionize.com/paristestconf-2027",
     "description": "",
     "relevance_score": 0.4,
-    "last_updated": "2026-12-08T17:39:27.517513",
+    "last_updated": "2026-12-09T19:57:11.158737",
     "id": "1b0d388b8cd9"
   },
   {
@@ -1908,7 +1926,7 @@
     "cfp_url": "https://www.sunseccon.org/2027/cfp",
     "description": "",
     "relevance_score": 0.5,
-    "last_updated": "2026-12-08T17:39:27.238882",
+    "last_updated": "2026-12-09T19:57:10.683654",
     "id": "45e07d2e16f7"
   },
   {
@@ -1924,7 +1942,7 @@
     "cfp_url": "https://www.socallinuxexpo.org/scale/24x/cfp",
     "description": "",
     "relevance_score": 0.5,
-    "last_updated": "2026-12-08T17:39:27.326754",
+    "last_updated": "2026-12-09T19:57:10.795707",
     "id": "06f684f171df"
   },
   {
@@ -1942,7 +1960,7 @@
     "cfp_url": "http://devopsdays.org/events/2027-los-angeles/propose",
     "description": "",
     "relevance_score": 0.7999999999999999,
-    "last_updated": "2026-12-08T17:39:27.098048",
+    "last_updated": "2026-12-09T19:57:10.452098",
     "id": "99c6a05cc82c"
   },
   {
@@ -1958,7 +1976,7 @@
     "cfp_url": "https://cfp.bsidesprg.cz/2027/cfp",
     "description": "",
     "relevance_score": 0.5,
-    "last_updated": "2026-12-08T17:39:27.238888",
+    "last_updated": "2026-12-09T19:57:10.683660",
     "id": "71865c40ff1a"
   },
   {
@@ -1974,7 +1992,7 @@
     "cfp_url": "https://ocxconf.org/call-for-proposals",
     "description": "",
     "relevance_score": 0.5,
-    "last_updated": "2026-12-08T17:39:27.326759",
+    "last_updated": "2026-12-09T19:57:10.795712",
     "id": "4d1790c7a809"
   },
   {
@@ -1990,7 +2008,7 @@
     "cfp_url": "https://stareast.techwell.com/speak-stareast",
     "description": "",
     "relevance_score": 0.4,
-    "last_updated": "2026-12-08T17:39:27.517519",
+    "last_updated": "2026-12-09T19:57:11.158743",
     "id": "836c998b7ddd"
   },
   {
@@ -2006,7 +2024,7 @@
     "cfp_url": "https://conference.eurostarsoftwaretesting.com/call-for-submissions",
     "description": "",
     "relevance_score": 0.5,
-    "last_updated": "2026-12-08T17:39:27.517524",
+    "last_updated": "2026-12-09T19:57:11.158749",
     "id": "ffc7a43d7c96"
   },
   {
@@ -2024,7 +2042,7 @@
     "cfp_url": null,
     "description": "",
     "relevance_score": 0.7,
-    "last_updated": "2026-12-08T17:39:27.098059",
+    "last_updated": "2026-12-09T19:57:10.452103",
     "id": "8b353539ed8f"
   },
   {
@@ -2040,7 +2058,7 @@
     "cfp_url": null,
     "description": "",
     "relevance_score": 0.3,
-    "last_updated": "2026-12-08T17:39:27.238895",
+    "last_updated": "2026-12-09T19:57:10.683667",
     "id": "5b75f4dbb0f8"
   },
   {
@@ -2058,7 +2076,7 @@
     "cfp_url": null,
     "description": "",
     "relevance_score": 0.5499999999999999,
-    "last_updated": "2026-12-08T17:39:27.098070",
+    "last_updated": "2026-12-09T19:57:10.452112",
     "id": "723c0388f6a8"
   },
   {
@@ -2076,7 +2094,7 @@
     "cfp_url": null,
     "description": "",
     "relevance_score": 0.7,
-    "last_updated": "2026-12-08T17:39:27.098075",
+    "last_updated": "2026-12-09T19:57:10.452116",
     "id": "e382c306d5b5"
   },
   {
@@ -2092,7 +2110,7 @@
     "cfp_url": null,
     "description": "",
     "relevance_score": 0.4,
-    "last_updated": "2026-12-08T17:39:27.238900",
+    "last_updated": "2026-12-09T19:57:10.683673",
     "id": "74535e8436aa"
   },
   {
@@ -2108,7 +2126,7 @@
     "cfp_url": "https://www.acceleratetomorrow.com/become-a-speaker#speakersform",
     "description": "",
     "relevance_score": 0.4,
-    "last_updated": "2026-12-08T17:39:27.404485",
+    "last_updated": "2026-12-09T19:57:10.923600",
     "id": "67de3522a070"
   },
   {
@@ -2126,7 +2144,7 @@
     "cfp_url": null,
     "description": "",
     "relevance_score": 0.5499999999999999,
-    "last_updated": "2026-12-08T17:39:27.098080",
+    "last_updated": "2026-12-09T19:57:10.452120",
     "id": "588f2c55d3e4"
   },
   {
@@ -2142,7 +2160,7 @@
     "cfp_url": null,
     "description": "",
     "relevance_score": 0.4,
-    "last_updated": "2026-12-08T17:39:27.238905",
+    "last_updated": "2026-12-09T19:57:10.683678",
     "id": "04bd66a02b65"
   }
 ]
