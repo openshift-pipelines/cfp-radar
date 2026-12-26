@@ -83,26 +83,6 @@ TRANSP:OPAQUE
 URL:https://compute.daytona.io
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:JavaLand
-DTSTART;VALUE=DATE:20270301
-DTEND;VALUE=DATE:20270304
-UID:c2dba2d1ceb5-event@cfp-radar
-DESCRIPTION:Website: https://www.javaland.eu\nTopics: devops
-LOCATION:Rust\, Germany
-TRANSP:OPAQUE
-URL:https://www.javaland.eu
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BASTA! Spring
-DTSTART;VALUE=DATE:20270301
-DTEND;VALUE=DATE:20270306
-UID:d1ca8bc41599-event@cfp-radar
-DESCRIPTION:Website: https://basta.net/frankfurt\nTopics: devops
-LOCATION:Frankfurt am Main\, Germany
-TRANSP:OPAQUE
-URL:https://basta.net/frankfurt
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[CFP Deadline] Mountain Camp
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
@@ -223,28 +203,6 @@ TRANSP:OPAQUE
 URL:https://www.socallinuxexpo.org/scale/24x
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[CFP Deadline] DevOpsDay LA
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-UID:99c6a05cc82c-cfp@cfp-radar
-DESCRIPTION:Website: https://devopsdays.org/events/2027-los-angeles\nCFP: 
- http://devopsdays.org/events/2027-los-angeles/propose\nTopics: devops
-LOCATION:Pasadena\, CA\, USA
-TRANSP:TRANSPARENT
-URL:http://devopsdays.org/events/2027-los-angeles/propose
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DevOpsDay LA
-DTSTART;VALUE=DATE:20270402
-DTEND;VALUE=DATE:20270403
-UID:99c6a05cc82c-event@cfp-radar
-DESCRIPTION:Website: https://devopsdays.org/events/2027-los-angeles\nCFP: 
- http://devopsdays.org/events/2027-los-angeles/propose\nTopics: devops
-LOCATION:Pasadena\, CA\, USA
-TRANSP:OPAQUE
-URL:https://devopsdays.org/events/2027-los-angeles
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[CFP Deadline] BSides Prague
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -333,16 +291,6 @@ TRANSP:OPAQUE
 URL:https://conference.eurostarsoftwaretesting.com
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:DevOpsCon San Diego
-DTSTART;VALUE=DATE:20270524
-DTEND;VALUE=DATE:20270529
-UID:8b353539ed8f-event@cfp-radar
-DESCRIPTION:Website: https://devopscon.io/san-diego\nTopics: devops
-LOCATION:San Diego\, CA\, USA
-TRANSP:OPAQUE
-URL:https://devopscon.io/san-diego
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:International Conference on Cybersecurity\, AI & Future Digital In
  frastructure
 DTSTART;VALUE=DATE:20270609
@@ -352,26 +300,6 @@ DESCRIPTION:Website: https://cyberfuture2027.com
 LOCATION:Singapore\, Singapore
 TRANSP:OPAQUE
 URL:https://cyberfuture2027.com
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:GopherCon Europe + HeyAI
-DTSTART;VALUE=DATE:20270614
-DTEND;VALUE=DATE:20270618
-UID:723c0388f6a8-event@cfp-radar
-DESCRIPTION:Website: https://www.gophercon.eu\nTopics: devops
-LOCATION:Berlin\, Germany
-TRANSP:OPAQUE
-URL:https://www.gophercon.eu
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DevOpsCon Berlin
-DTSTART;VALUE=DATE:20270614
-DTEND;VALUE=DATE:20270619
-UID:e382c306d5b5-event@cfp-radar
-DESCRIPTION:Website: https://devopscon.io/berlin\nTopics: devops
-LOCATION:Berlin\, Germany
-TRANSP:OPAQUE
-URL:https://devopscon.io/berlin
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:IT Security Summit Berlin
@@ -404,16 +332,6 @@ DESCRIPTION:Website: https://www.acceleratetomorrow.com\nCFP: https://www.
 LOCATION:Berlin\, Germany
 TRANSP:OPAQUE
 URL:https://www.acceleratetomorrow.com
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BASTA! Fall
-DTSTART;VALUE=DATE:20270927
-DTEND;VALUE=DATE:20271002
-UID:588f2c55d3e4-event@cfp-radar
-DESCRIPTION:Website: https://basta.net/mainz\nTopics: devops
-LOCATION:Mainz\, Germany
-TRANSP:OPAQUE
-URL:https://basta.net/mainz
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:IT Security Summit Munich
